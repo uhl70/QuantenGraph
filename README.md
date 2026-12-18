@@ -1,11 +1,12 @@
 ![Icon](https://github.com/uhl70/Quantengraph/blob/main/QuantengraphLogo.png)
 
 **NEU**
+- Betrieb mit mehreren Monitoren unterschiedliche Auflösungen grundlegend überarbeitet.
 - **Toolbar** bildet Knoten und Kantentemplates grafisch zum einfachen Einfügen an.
 - **Resizeable** Knoten auch mit Multiselektion.
 - (Datentemplates können für Knoten/Kanten vordefiniert sein und erscheinen bei Neuanlage.)
 
-# QuantenGraph 0.9.9.3 Beta
+# QuantenGraph 0.9.9.4 Beta
 
 QuantenGraph – Informationen grafisch darstellen
 
@@ -36,5 +37,5 @@ nicht für Schäden, die direkt oder indirekt durch die Nutzung dieser Software 
 Kontakt:
 qg@np-doc.de
 
-Stand: Oktober 2026
+Stand: Dezember 2026
 

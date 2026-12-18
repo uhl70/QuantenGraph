@@ -17,7 +17,10 @@ Die übersichtliche Zeichenfläche, freie Anordnung und vielfältigen Objekt- un
 Lauffähig unter Windows 7, 10, 11 64-Bit
 
 Download hier bei
-[GitHub](https://github.com/uhl70/QuantenGraph/releases/tag/v0.9.9-Beta)
+[GitHub](https://github.com/uhl70/QuantenGraph/releases/tag/v0.9.9.4-Beta)
+oder
+[Heise](https://www.heise.de/download/product/quantengraph)
+
 
 # QuantenGraph – Freeware License
 Copyright (c) 2026 Ulrich Daugs
